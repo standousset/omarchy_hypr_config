@@ -1,13 +1,14 @@
 hl.config({
 	input = {
 		kb_layout = "fr",
-		kb_variant = "ergol",
-		kb_options = "compose:caps",
+		kb_variant = "ergol", -- ou "ergol_iso" pour la variante ISO
+		kb_options = "compose:caps,shift:both_capslock_cancel", -- conserve les options Omarchy par défaut ; ajoutez ,grp:alts_toggle si multi-layout
 		touchpad = {
 			natural_scroll = true, -- optionnel : pour le pavé tactile aussi
 		},
 	},
 })
+
 -- Keep only your personal input overrides here. Uncommented settings below
 -- replace Omarchy's defaults.
 
